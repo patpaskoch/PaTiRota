@@ -35,7 +35,8 @@ Regeln und Eintragen von Ergebnissen: [PaTiAdmin/docs/TESTING.md](https://github
 - [ ] PT-ROTA-010 `/prota`, `/patirota`, `/prota toggle` blenden das Fenster ein und aus; `/prota show`, `hide`
 - [ ] PT-ROTA-011 Am Header verschieben; Position bleibt nach `/reload`
 - [ ] PT-ROTA-012 Lock/Unlock, Größe (Scale) und Panel-Deckkraft wirken
-- [ ] PT-ROTA-013 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`
+- ~~PT-ROTA-013 ••• → Einklappen: nur der Header bleibt; Ausklappen; bleibt nach `/reload`~~
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [ ] PT-ROTA-014 Ohne Skills: Hinweis „Noch keine Skills …“, kein leeres Fenster
 - [ ] PT-ROTA-015 Test Mode `/prota test`: vier Beispiel-Skills, Sturmschlag hervorgehoben und BEREIT, 3.2 s / 6.8 s,
   TEST-Badge; Klick wirkt nichts
